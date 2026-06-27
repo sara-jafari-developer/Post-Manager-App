@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Post Manager App | Details | Sara Jafari</title>
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+    <div class="container py-5">
+        <a href="index.html" class="back-btn">Back</a>
+        <section class="hero-box p-4 p-md-5 mb-4 mt-4 mt-md-0">
+            <div>
+                <div class="d-flex justify-content-between align-items-center">
+                    <h1 class="fs-5 fw-bold mb-2" id="post-title">loading...</h1>
+                </div>
+
+                <p class="meta-text mb-1 mt-2" id="post-body">loading...</p>
+            </div>
+        </section>
+
+        <div id="loadingBox" class="status-box status-loading show mb-3">
+            Loading posts...
+        </div>
+
+        <div id="errorBox" class="status-box status-error mb-3"></div>
+
+        <section>
+            <div class="row mt-5">
+                <div class="col-12 ps-4">
+                    <h4>Comments:</h4>
+                </div>
+            </div>
+
+            <div class="row mt-4" id="commentBox">
+
+            </div>
+        </section>
+    </div>
+
+    <footer class="mb-4 mt-2">
+        <p>Inplemented by Sara Jafari</p>
+
+        <ul class="d-flex justify-content-center align-items-center gap-2">
+            <li>
+                <a target="_blank" href="https://github.com/sara-jafari-developer">
+                    <img src="assets/images/github.png" alt="Sara Jafari GitHub | front-end developer">
+                </a>
+            </li>
+        </ul>
+    </footer>
+
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/detail.js"></script>
+</body>
+
+</html>

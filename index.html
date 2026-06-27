@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Post Manager App | Sara Jafari</title>
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+    <div class="container py-5">
+        <section class="hero-box p-4 p-md-5 mb-4">
+            <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-4">
+                <div>
+                    <h1 class="display-6 fw-bold mb-3">Post Manager</h1>
+                    <p class="meta-text mb-0">
+                        This project is not a real production project and is implemented solely as a portfolio sample to
+                        demonstrate front-end development skills. The data is fetched from <a
+                            href="https://jsonplaceholder.typicode.com/">Json Placeholder</a> the and no
+                        information is actually stored.
+                    </p>
+                </div>
+
+                <div class="glass-panel text-center" id="date"></div>
+            </div>
+        </section>
+
+        <section class="glass-panel p-4 mb-4 ">
+            <div class="row g-3 align-items-end">
+                <div class="col-12 col-lg-8">
+                    <label for="searchInput" class="form-label fw-semibold">Search Posts</label>
+                    <input type="text" id="searchInput" class="form-control"
+                        placeholder="Search by title or content..." />
+                </div>
+
+                <div class="col-12 col-lg-4 d-grid ">
+                    <button id="addPostBtn" class="btn btn-success-soft">
+                        Add New Post
+                    </button>
+
+                    <button id="closePostBtn" class="btn btn-danger-soft d-none">
+                        Cancel
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <form class="glass-panel p-4 mb-4 d-none" id="addPostSection">
+            <div class="row g-3 align-items-end">
+                <div class="col-12">
+                    <label for="titleInput" class="form-label fw-semibold">Post Title</label>
+                    <span data-field="title" class="text-danger error_text"></span>
+                    <input type="text" id="titleInput" class="form-control" placeholder="Enter title" />
+                </div>
+
+                <div class="col-12">
+                    <label for="bodyInput" class="form-label fw-semibold">Post Content</label>
+                    <span data-field="body" class="text-danger error_text"></span>
+                    <textarea id="bodyInput" rows="4" class="form-control"
+                        placeholder="Write post content..."></textarea>
+                </div>
+            </div>
+            <div class="col-12 mt-4 d-grid">
+                <button type="submit" id="addBtn" class="btn btn-success-soft w-mc">
+                    Add
+                </button>
+            </div>
+        </form>
+
+
+        <div id="loadingBox" class="status-box status-loading show mb-3">
+            Loading posts...
+        </div>
+
+        <div id="errorBox" class="status-box status-error mb-3"></div>
+
+        <section>
+            <div id="postsRow" class="row g-4">
+
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-12 text-center">
+                    <button onclick="scrollToUp()" class="btn btn-sm btn-outline-info">
+                        Back to top
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="mb-4 mt-2">
+        <p>Inplemented by Sara Jafari</p>
+
+        <ul class="d-flex justify-content-center align-items-center gap-2">
+            <li>
+                <a target="_blank" href="https://github.com/sara-jafari-developer">
+                    <img src="assets/images/github.png" alt="Sara Jafari GitHub | front-end developer">
+                </a>
+            </li>
+        </ul>
+    </footer>
+
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
