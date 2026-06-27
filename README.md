@@ -5,6 +5,8 @@ A modern and fully functional **Post Management Dashboard** built as a front-end
 
 > **Note**: This is **not** a production application. All data is fetched from [JSONPlaceholder](https://jsonplaceholder.typicode.com/) (fake REST API) and no real information is stored or persisted.
 
+### 🌐 [Visit Demo](https://sara-jafari-developer.github.io/Post-Manager-App/)
+
 ## ✨ Features
 
 - **Browse Posts**: Display all posts in elegant glassmorphic cards
